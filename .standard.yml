@@ -8,7 +8,7 @@ setup: done
 license: CC-BY-4.0
 content_language: es
 github:
-  description: 'Undergraduate thesis: autonomous indoor navigation and exploration with a differential-drive mobile robot.'
+  description: Tesis sobre un robot pequeño que recorre solo un espacio interior y dibuja su mapa.
   homepage: ''
   topics:
   - documentation
