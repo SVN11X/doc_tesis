@@ -1,0 +1,25 @@
+# The content of each image. The style and the icons live in SVN11X/standards. Never edit an SVG by hand.
+# From a clone of standards: python scripts/diagrams.py build --folder ../doc_tesis/docs/images
+
+diagrams:
+  what-the-robot-does:
+    format: steps
+    title: {es: "¿Qué hace el robot?", en: "What does the robot do?"}
+    alt:
+      es: "El robot recorre el interior, dibuja un mapa y termina cuando ya no le queda zona por conocer."
+      en: "The robot travels the indoor space, draws a map and stops when there is no unknown area left."
+    cards:
+      - {role: work, icon: robot, es: ["Explora", "se mueve solo"], en: ["Explores", "moves alone"]}
+      - {role: work, icon: image, es: ["Dibuja", "un mapa"], en: ["Draws", "a map"]}
+      - {role: ok, icon: approved, es: ["Termina", "sin ayuda"], en: ["Finishes", "without help"]}
+
+  how-it-works:
+    format: steps
+    title: {es: "¿Cómo sabe por dónde ir?", en: "How does it know where to go?"}
+    alt:
+      es: "Un sensor láser mide las distancias, un computador pequeño arma el mapa y decide, y una placa mueve las ruedas."
+      en: "A laser sensor measures distances, a small computer builds the map and decides, and a board moves the wheels."
+    cards:
+      - {role: neutral, icon: search, es: ["Sensor láser", "mide distancias"], en: ["Laser sensor", "gets distances"]}
+      - {role: work, icon: circuit, es: ["Computador", "mapa y destino"], en: ["Computer", "map and goal"]}
+      - {role: work, icon: change, es: ["Placa", "mueve ruedas"], en: ["Board", "moves wheels"]}
